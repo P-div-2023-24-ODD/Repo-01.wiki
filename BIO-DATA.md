@@ -1,6 +1,6 @@
 |SPECIFICATIONS|PERSON 1|PERSON 2|PERSON 3|PERSON 4|PERSON 5|
 |--------------|--------|--------|--------|--------|--------|
-|IMAGE:|![spoorti](1697103162045)|
+|IMAGE:|
 |NAME:|SPOORTI R B | VRUNDA N PATIL| SARVESH BIRAL| VINAYSWARUP C N | SUDARSHAN R D | 
 |ADDRESS:|KLE TECH UNIVERSITY |KLE TECH UNIVERSITY |KLE TECH UNIVERSITY |KLE TECH UNIVERSITY |KLE TECH UNIVERSITY |
 |EMAIL:|01fe23bec246@kletech.ac.in | 01fe23bec248@kletech.ac.in | 01fe23bcs049@kletech.ac.in | 01fe23bcs051@kletech.ac.in | 01fe23bee079@kletech.ac.in |
