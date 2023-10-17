@@ -1,6 +1,6 @@
 # 1.1 Question and answer
 ## Need Statement : 
-Arduino Based Paper Cutting Machine
+Arduino Based Gaming Machine
 ### 1.1 Question and Answer
 | SI no. | Questions | Answers | Objective | Constraint | Function |
 |--------|-----------|---------|-----------|------------|----------|
