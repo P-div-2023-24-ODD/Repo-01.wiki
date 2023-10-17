@@ -31,23 +31,23 @@ Arduino Based Gaming Machine
 |2|Machine should be Semiautomatic|
 |3|Machine should be Portable |
 |4|Machine should contain Ports to change the programming|
-|5|Machine will be used as commercially|
-|6|Paper should cut through Blade|
-|7|Spare part and service should be provided |
-### Problem defination verison 1.1
-Paper cutting machine should work in battery as well as power supply,it should be semi automatic and also Portable , It should contain ports to change programming and this machine should be used as commercially and paper should cut through the blade as well as spare part and service should be provided.
+|5|Machine should have battery backup|
+|6|Spare part and service should be provided |
+### Problem defination verison 1.
+Gaming machine should work in battery as well as power supply,it should be semi automatic and also Portable , It should contain ports to change programming and spare part and service should be provided.
 ### 1.3 Identify Constraint 
 | SI no. | Constraint |
 |--------|------------|
-|1|The Budget for the machine is 10,000 Rs|
-|2|Machine should Cut only A4 size Papers |
-|3|Size of the machine should be 3ft * 3ft * 3ft|
-|4|Weight of the machine should be 5Kg|
-|5|Machine should cut each paper in 3 seconds|
-|6|Machine should work in 220V |
+|1|The Budget for the machine is 5000 Rs|
+|2|Size of the machine should be 1ft * 0.5ft * 1ft|
+|3|Weight of the machine should be under 1.5Kg|
+|4|Once charged it should run for 2-3 hours|
+|5|Machine should be prepared under 2-3 months|
+|6|Materials of maze like wooden/plastic/carbon fiber are preffered|
+|7|Material of ball like marble/aluminium/rubber are preffered|
 ### Problem defination verison 1.2
-The budget for the paper cutting machine is 10,000 rs and machine should cut only A4 size paper, it should be 3ft * 3ft * 3ft in size 
-as well as the weight should be 5 kg and machine should cut each paper in 3 seconds, it should work in 220V current.
+The budget for the Gaming machine is 5000 Rs, it should be 1ft * 0.5ft * 1ft in size 
+as well as the weight should be under 1.5 kg it should work in 220V current.
 ### 1.4 Establish Function
 | SI no. | Funcion |
 |--------|---------|
