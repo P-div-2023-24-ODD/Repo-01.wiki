@@ -44,18 +44,16 @@ Gaming machine should work in battery as well as power supply,it should be semi 
 |6|Materials of maze like wooden/plastic/carbon fiber are preffered|
 |7|Material of ball like marble/aluminium/rubber are preffered|
 ### Problem defination verison 1.2
-The budget for the Gaming machine is 5000 Rs, it should be 1ft * 0.5ft * 1ft in size 
+The budget for the Gaming machine is 5000 Rs, it should be of the dimensions 1ft * 0.5ft *1 ft , weighing not more than 1.5 kg and should should run for 2 to 3 hours once charged.machine should be prepared under 2 to 3 months and could use wooden,plastic,fiber,as materials and rolling balls like marbles, aluminium ,and rubber
 as well as the weight should be under 1.5 kg it should work in 220V current.
 ### 1.4 Establish Function
-| SI no. | Funcion |
+| SI no. | Function |
 |--------|---------|
 |1|Machine should have an indicator to signal process completion|
 |2|Machine should be in single player mode|
-|3|LED lights in manchine should blink alternatively|
+|3|LED lights in machine should blink alternatively|
 |4|Machine must display winner and time taken by player on LCD screen |
-|5|Machine should play music while plaing|
-|6|Machine should auto off when no one is playing|
+|5|Machine should play music while playing|
+|6|Machine should be turned ,auto off when no one is playing|
 ### Problem defination verison 1.3
-Paper cutting machine should cut multiple paper at a time and also in different shapes and sizes, machine should display 
-ongoing process in the screen and also screen should be touch sensitive, sensors should indicate alerts in the screen for empty paper,
-Machine should be Jam resistance.
+machine should have an indicator which should signal the process completion and should be single player mode and with some led lights blinking alternately and it should display the winner and time taken by the player on the LCD screen . The machine should play music while playing and should have turned off automatically when not in use .
