@@ -12,18 +12,16 @@ Arduino Based Gaming Machine
 |6|What other features are expected?|It should have an indicator to singal process completion| | Y | |
 |7|How much budget your expecting?|Try to make it within Rs 5000| | | Y |
 |8|What should be the player mode?|Single| | Y |
-|9|What should be the battery backup charged?|It should run for 2-3 hours| | | Y |
-|10|What entertainment is expected for children?| | Y | |
-|11|should machine give alerts after papers are empty?|Yes| Y | | |
-|12|How fast should it cut the paper?|3 sec per one cut| |  | |
-|13|Should machine gets auto turn off when interference of things other than paper?|Yes| | | ✔ |
-|14|Should it be Portable or Fixed?|Portable|✔|
-|15|Should it contain ports to change the programming of the Machine?|Yes| ✔|
-|16|What is the primary use of the machine?|Commerical use| ✔| 
-|17|Which type of model do you need in paper cutting machine?|Blade Cutting| ✔ | 
-|18|Are support service and spare parts provided with the machine?|Yes| ✔|
-|19|Does it have jam resistance ?|Yes| | | ✔|
-|20|What should be the voltage of paper cutting machine?|220V| | ✔ |
+|9|What should be the battery backup charged?|Once charged, It should run for 2-3 hours| | | Y |
+|10|What entertainment is expected for children?|Alternative on and off, of led lights | | Y |
+|11|should machine have inbuilt led lights for decoration?|Yeah should contain rgb light| Y | | |
+|12|What is the duration to prepare this machine?|2-3 months| | | Y |
+|13|Should machine have any screen to display?|Yeah it should contain LCD screen attached with it| Y | | |
+|14|How you want power supply, battery or direct power supply?|We want direct power supply as well as battery| | Y | |
+|15|Wha6 kind of material you want to used?|Wooden/plastic/carbon fiber| | | Y |
+|16|What type of ball you want to be used?|Marble/aluminium/rubber ball| | | Y | 
+|17|How should it accept the input?|User input| | Y | | 
+|18|What about the sensors in the machine?|IR sensor/motion sensor| | | Y |
 ### 1.2 Identifying Clients Objective
 | SI no. | Objectives |
 |--------|------------|
