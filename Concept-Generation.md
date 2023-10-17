@@ -12,6 +12,24 @@
 # 2.2 Function tree
 ![image](https://github.com/P-div-2023-24-ODD/Repo-01/assets/146371991/eb749729-7951-4b93-8346-b838151498fb)
 
+# 2.3 functional clustering
+
+
+
+
+# 2.4 Sub systems identified
+
+
+
+
+# 2.5 Establising means morphological chart
+
+
+
+# 2.6 Concept generation
+## 2.6.1 Concept 1
+
+
 
 
 
