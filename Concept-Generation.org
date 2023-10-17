@@ -1,19 +1,18 @@
 2.1 Establishing  Functions 
 
 |SL.NO  |         FUNCTIONS         |
-|  01   |                           |
-|  02   |                           |
-|  03   |                           |
-|  04   |                           | 
-|   05  |                           |
-|  06   |                           |
+|  01   |     Set up interface where the maze is presented to the user.                        |
+|  02   |     Detecting and processing  user input from Buttons/Joystick/Sensors                      |
+|  03   |     Signals the Players 's Win By Blinking Lights Or By Playing Melody Song                      |
+|  04   |     The timer Will Start When the Game Starts And Player Has To Finish Before It Ends                     | 
+|   05  |     Implements "a game-over" condition when the user fails to navigate the maze                      |
+|  06   |     Allows The User To Reset Or Restart The Game If They Want To Play Again.                |
 |  07   |                           |
 |08|          |
 |09| |
 |10|   |
 
 2.2 Function tree
-|https://d.docs.live.net/6d752b5184e9f00a/%E6%96%87%E4%BB%B6/function%20tree/function%20tree/function%20tree.pptx|
 
 
 
