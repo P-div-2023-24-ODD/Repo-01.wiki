@@ -50,12 +50,11 @@ as well as the weight should be under 1.5 kg it should work in 220V current.
 | SI no. | Funcion |
 |--------|---------|
 |1|Machine should have an indicator to signal process completion|
-|2|Machine should cut papers in diffrent shapes and sizes |
-|3|Machine should show the ongoing process in screen|
-|4|Screen in the machine should be Touch screen |
-|5|Machine should have to give alerts when paper are empty|
-|6|Machine should auto off when sensor detects things other than paper|
-|7|Machine should be Jam resistance |
+|2|Machine should be in single player mode|
+|3|LED lights in manchine should blink alternatively|
+|4|Machine must display winner and time taken by player on LCD screen |
+|5|Machine should play music while plaing|
+|6|Machine should auto off when no one is playing|
 ### Problem defination verison 1.3
 Paper cutting machine should cut multiple paper at a time and also in different shapes and sizes, machine should display 
 ongoing process in the screen and also screen should be touch sensitive, sensors should indicate alerts in the screen for empty paper,
