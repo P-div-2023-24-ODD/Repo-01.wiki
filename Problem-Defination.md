@@ -45,7 +45,7 @@ Gaming machine should work in battery as well as power supply,it should be semi 
 |7|Material of ball like marble/aluminium/rubber are preffered|
 ### Problem defination verison 1.2
 The budget for the Gaming machine is 5000 Rs, it should be of the dimensions 1ft * 0.5ft *1 ft , weighing not more than 1.5 kg and should should run for 2 to 3 hours once charged.machine should be prepared under 2 to 3 months and could use wooden,plastic,fiber,as materials and rolling balls like marbles, aluminium ,and rubber
-as well as the weight should be under 1.5 kg it should work in 220V current.
+as well as the weight should be under 1.5 kg.
 ### 1.4 Establish Function
 | SI no. | Function |
 |--------|---------|
