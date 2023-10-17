@@ -10,7 +10,7 @@
 
 
 * 2.2 Function Tree
-|
+![image](https://github.com/P-div-2023-24-ODD/Repo-01/assets/146371991/eb749729-7951-4b93-8346-b838151498fb)
 
 
 
