@@ -4,18 +4,18 @@ Arduino Based Gaming Machine
 ### 1.1 Question and Answer
 | SI no. | Questions | Answers | Objective | Constraint | Function |
 |--------|-----------|---------|-----------|------------|----------|
-|1|Should the gaming machine be automatic or manual?|The machine should be semi automatic| | ✔ | |
-|2|Machine should be fixed or portable?|The machine should be portable| | ✔ | |
-|3|What should be the size of the macine?|Dimenssions:1ftx0.5ftx1ft|✔ |
-|4|What should be the maximum weightof the macine?|Less than 1.5kg|✔| |
-|5|Should the gaming machine have timer|Yes| | ✔ | |
-|6|What other features are expected?|It should have an indicator to singal process completion| | | ✔|
-|7|How much budget your expecting?|Try to make it within Rs 5000| | | ✔|
-|8|What should be the player mode?|Single| ✔|
-|9|What should be the battery backup charged?|It should run for 2-3 hours| | | ✔ |
-|10|What entertainment is expected for children?| | | | ✔|
-|11|should machine give alerts after papers are empty?|Yes| | | ✔ |
-|12|How fast should it cut the paper?|3 sec per one cut| | ✔ | |
+|1|Should the gaming machine be automatic or manual?|The machine should be semi automatic| Y | | |
+|2|Machine should be fixed or portable?|The machine should be portable| Y | | |
+|3|What should be the size of the macine?|Dimenssions:1ftx0.5ftx1ft| | | Y |
+|4|What should be the maximum weightof the macine?|Less than 1.5kg| | | Y |
+|5|Should the gaming machine have timer|Yes| Y | | |
+|6|What other features are expected?|It should have an indicator to singal process completion| | Y | |
+|7|How much budget your expecting?|Try to make it within Rs 5000| | | Y |
+|8|What should be the player mode?|Single| | Y |
+|9|What should be the battery backup charged?|It should run for 2-3 hours| | | Y |
+|10|What entertainment is expected for children?| | Y | |
+|11|should machine give alerts after papers are empty?|Yes| Y | | |
+|12|How fast should it cut the paper?|3 sec per one cut| |  | |
 |13|Should machine gets auto turn off when interference of things other than paper?|Yes| | | ✔ |
 |14|Should it be Portable or Fixed?|Portable|✔|
 |15|Should it contain ports to change the programming of the Machine?|Yes| ✔|
@@ -51,7 +51,7 @@ as well as the weight should be under 1.5 kg it should work in 220V current.
 ### 1.4 Establish Function
 | SI no. | Funcion |
 |--------|---------|
-|1|Machine should cut multiple paper at time|
+|1|Machine should have an indicator to signal process completion|
 |2|Machine should cut papers in diffrent shapes and sizes |
 |3|Machine should show the ongoing process in screen|
 |4|Screen in the machine should be Touch screen |
