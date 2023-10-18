@@ -1,5 +1,5 @@
 
-5.1.1 Assign weights to the objectives
+* 5.1.1 Assign weights to the objectives :
 | Objectives | Weights | 
 | Use of standard parts | 6 |
 | Battery backup | 9 |
@@ -7,7 +7,7 @@
 | cost | 8 |
 | Portable | 2 |
 
-5.1.2 Pugh chart
+* 5.1.2 Pugh chart :
 |Design objectives | Weights | Design 1|Design 2|Design 3|Design 4|Design 5|
 | Use of standard parts| 6 | Datum |0|++|+|0|
 | Batter backup | 9 | Datum |+|+|0|-|
