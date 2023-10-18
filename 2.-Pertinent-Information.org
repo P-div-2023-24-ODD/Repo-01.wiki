@@ -21,3 +21,4 @@ https://youtu.be/ph2Mux-9VUw?si=HMMpPCQD3DTQgpDw
 |07|Battery|
 |08|Sensors|
 |09|LCD display|
+ 
