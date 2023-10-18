@@ -11,5 +11,13 @@ Fourth concept :
 https://youtu.be/ph2Mux-9VUw?si=HMMpPCQD3DTQgpDw
 
  
-|SL.No|Components or parts used|Links|
-|01
+|SL.No|Components or parts used|
+|01|Ardiuno|
+|02|Breadboard|
+|03|Motors|
+|04|Buzzer|
+|05|Joystick,Phone,button|
+|06|wires|
+|07|Battery|
+|08|Sensors|
+|09|LCD display|
