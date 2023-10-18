@@ -1,0 +1,19 @@
+
+5.1.1 Assign weights to the objectives
+| Objectives | Weights | 
+| Use of standard parts | 6 |
+| Battery backup | 9 |
+| Aesthetic | 5 |
+| cost | 8 |
+| Portable | 2 |
+
+5.1.2 Pugh chart
+|Design objectives | Weights | Design 1|Design 2|Design 3|Design 4|Design 5|
+| Use of standard parts| 6 | Datum |0|++|+|0|
+| Batter backup | 9 | Datum |+|+|0|-|
+| Aesthetic | 5 | Datum |0|++|-|+|
+| Cost | 8 | Datum |-|+|+|++|
+| Portable | 2 | Datum |+|++|+|0|
+| Score(+)||0|11|43|16|21|
+| Score(-)||0|8|0|5|9|
+| Total ||0|3|43|11|12|
