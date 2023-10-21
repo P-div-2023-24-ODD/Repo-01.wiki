@@ -17,5 +17,21 @@ Fourth concept : [[https://youtu.be/ph2Mux-9VUw?feature=shared]]
 |06|wires|
 |07|Battery|
 |08|Sensors|
+|09| OLED display or a suitable screen for displaying the maze|
 
+ |Game Mechanics|:
+1.Movement control:
+-Accelerometer/Gyroscope Control
+-IR Sensors or Ultrasonic Sensors:
+ To detect obstacles or walls in the maze
+-Joystick
+-Servo motor based( buttons)
+
+2.  Maze generation 
  
+3. Game logic 
+  On the input of ball the sensor detects the ball which turns the timer on ends after reaching final point.
+
+
+
+
