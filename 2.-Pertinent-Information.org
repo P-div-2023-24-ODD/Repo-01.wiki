@@ -33,9 +33,11 @@ Fourth concept : [[https://youtu.be/ph2Mux-9VUw?feature=shared]]
   On the input of ball the sensor detects the ball which turns the timer on ends after reaching final point.
 
 4. Smartphone App (Bluetooth/Wi-Fi):
-
-Connect your Arduino to a smartphone app via Bluetooth or Wi-Fi. The app can have virtual controls on the screen for movement
+Connect Arduino to a smartphone app via Bluetooth or Wi-Fi. The app can have virtual controls on the screen for movement
     [[https://youtu.be/5HlKYXY0-QY?feature=shared]]
+
+5.Gesture Control Glove:
+ A glove with sensors on the fingers to detect hand gestures for controlling the character's movement
 
 
 
