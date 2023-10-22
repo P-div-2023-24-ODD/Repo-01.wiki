@@ -24,7 +24,28 @@
 3. Navigation of gyro
 4. spinning of motors
 
+* 5.3 Interaction details
+| subsystem 1 | subsystem 2 | subsystem 3 | subsystem 4 |
+| Spatial |  |  |  |
+| Data |  |  |  |
+| Material |  | |  |
 
 
+| subsystem 2 | subsystem 1 | subsystem 3 | subsystem 4 |
+| Spatial | |  |  |
+| Data | |  | |
+| Material | |  | |
 
 
+| subsystem 3 | subsystem 1 | subsystem 2 | subsystem 4 |
+| Spatial |  |  |  |
+| Data |  |  |  |
+| Material | |  | |
+
+
+| subsystem 4 | subsystem 1 | subsystem 2 | subsystem 3 |
+| Spatial | | | |
+| Data | | | |
+| Material | | | |
+
+ 
