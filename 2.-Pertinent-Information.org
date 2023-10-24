@@ -8,8 +8,8 @@ Third concept : [[https://youtu.be/J5sxMfFcI6A?feature=shared]]
 Fourth concept : [[https://youtu.be/ph2Mux-9VUw?feature=shared]]
 
  
-|SL.No|Components or parts used|
-|01|Ardiuno|
+|SL.No|Components or parts used | Links |
+|01|Ardiuno| https://www.arduino.cc/ |
 |02|Breadboard|
 |03|Motors|
 |04|Buzzer|
