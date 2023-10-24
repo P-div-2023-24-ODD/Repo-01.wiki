@@ -20,7 +20,7 @@ Fourth concept : [[https://youtu.be/ph2Mux-9VUw?feature=shared]]
 |07|Battery|[[https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FElectric_battery&psig=AOvVaw2Y9fzAkx6a2ap2xapB7yGf&ust=1698254444613000&source=images&cd=vfe&opi=89978449&ved=2ahUKEwj-2MX4mI-CAxWh2zgGHQmfAiYQr4kDegUIARCIAQ]]
 |08|Sensors|[[https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Fir-sensor-22341464330.html&psig=AOvVaw08ttQyiKHCC6A3prglmsl9&ust=1698254477309000&source=images&cd=vfe&opi=89978449&ved=2ahUKEwjbpJGImY-CAxXrl2MGHfGqDBwQr4kDegQIARBU]]
 |09| OLED display or a suitable screen for displaying the maze|[[https://www.google.com/url?sa=i&url=https%3A%2F%2Fnettigo.eu%2Fproducts%2Foled-display-0-96-i2c-128x64-ssd1306-white&psig=AOvVaw0e9qYFahVSP9d9FSe1dr3n&ust=1698254509480000&source=images&cd=vfe&opi=89978449&ved=2ahUKEwiU6ryXmY-CAxWE2jgGHfwvDq4Qr4kDegUIARDPAQ]]
-
+|10|Gyroscope|[[https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.thegamer.com%2Ffortnite-gyro-controls-user-guide-explained%2F&psig=AOvVaw0ytM_-efwevG-HkP4Jg5jr&ust=1698254997652000&source=images&cd=vfe&opi=89978449&ved=2ahUKEwjYwKCAm4-CAxV52jgGHUDSDwEQr4kDegQIARBU]]
  
 
 |Game Mechanics|:
