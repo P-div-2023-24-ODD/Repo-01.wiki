@@ -13,13 +13,13 @@ Fourth concept : [[https://youtu.be/ph2Mux-9VUw?feature=shared]]
 |SL.No|Components or parts used | Links |
 |01|Ardiuno| [[https://www.arduino.cc/?feature=share]] |
 |02|Breadboard| [[https://robocraze.com/blogs/post/what-is-bread-board#:~:text=Advantages%20of%20breadboard%3A,-Using%20a%20breadboard&text=To%20fix%20the%20components%2C%20no,easily%20insert%20the%20component%20leads.]]
-|03|Motors|
-|04|Buzzer|
-|05|Joystick,Phone,button|
-|06|wires|
-|07|Battery|
-|08|Sensors|
-|09| OLED display or a suitable screen for displaying the maze|
+|03|Motors|[[https://www.google.com/url?sa=i&url=https%3A%2F%2Flearn.adafruit.com%2Fall-about-stepper-motors%2Fwhat-is-a-stepper-motor&psig=AOvVaw0q8XpD6X1ue-OqNoW5UUir&ust=1698254198177000&source=images&cd=vfe&opi=89978449&ved=2ahUKEwjruYSDmI-CAxWKzaACHRvZAikQr4kDegUIARD2AQ]]
+|04|Buzzer|[[https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.amazon.in%2FBuzzer-Small-Enclosed-Piezo-Electronic%2Fdp%2FB07P87BWVY&psig=AOvVaw1DsBipv8FtagnzrOVRrmDU&ust=1698254312277000&source=images&cd=vfe&opi=89978449&ved=2ahUKEwjWyLi5mI-CAxUu3DgGHfULBWMQr4kDegUIARDCAQ]]
+|05|Joystick,Phone,button|[[https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.engineersgarage.com%2Fjoysticks%2F&psig=AOvVaw3ylKO9q_Mda085uJvftGDr&ust=1698254363059000&source=images&cd=vfe&opi=89978449&ved=2ahUKEwjEidTRmI-CAxUJ2jgGHYo9DBEQr4kDegUIARCOAQ]]
+|06|wires|[[https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Fconnecting-wires-and-cables-set-of-30-12390061191.html&psig=AOvVaw2LazRP6KQMQdsHyAdV1yU7&ust=1698254401500000&source=images&cd=vfe&opi=89978449&ved=2ahUKEwiOpf7jmI-CAxUIrGMGHULDAaUQr4kDegQIARBz]]
+|07|Battery|[[https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FElectric_battery&psig=AOvVaw2Y9fzAkx6a2ap2xapB7yGf&ust=1698254444613000&source=images&cd=vfe&opi=89978449&ved=2ahUKEwj-2MX4mI-CAxWh2zgGHQmfAiYQr4kDegUIARCIAQ]]
+|08|Sensors|[[https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Fir-sensor-22341464330.html&psig=AOvVaw08ttQyiKHCC6A3prglmsl9&ust=1698254477309000&source=images&cd=vfe&opi=89978449&ved=2ahUKEwjbpJGImY-CAxXrl2MGHfGqDBwQr4kDegQIARBU]]
+|09| OLED display or a suitable screen for displaying the maze|[[https://www.google.com/url?sa=i&url=https%3A%2F%2Fnettigo.eu%2Fproducts%2Foled-display-0-96-i2c-128x64-ssd1306-white&psig=AOvVaw0e9qYFahVSP9d9FSe1dr3n&ust=1698254509480000&source=images&cd=vfe&opi=89978449&ved=2ahUKEwiU6ryXmY-CAxWE2jgGHfwvDq4Qr4kDegUIARDPAQ]]
 
  |Game Mechanics|:
 1.Movement control:
