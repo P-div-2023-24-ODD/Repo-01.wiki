@@ -21,7 +21,9 @@ Fourth concept : [[https://youtu.be/ph2Mux-9VUw?feature=shared]]
 |08|Sensors|[[https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Fir-sensor-22341464330.html&psig=AOvVaw08ttQyiKHCC6A3prglmsl9&ust=1698254477309000&source=images&cd=vfe&opi=89978449&ved=2ahUKEwjbpJGImY-CAxXrl2MGHfGqDBwQr4kDegQIARBU]]
 |09| OLED display or a suitable screen for displaying the maze|[[https://www.google.com/url?sa=i&url=https%3A%2F%2Fnettigo.eu%2Fproducts%2Foled-display-0-96-i2c-128x64-ssd1306-white&psig=AOvVaw0e9qYFahVSP9d9FSe1dr3n&ust=1698254509480000&source=images&cd=vfe&opi=89978449&ved=2ahUKEwiU6ryXmY-CAxWE2jgGHfwvDq4Qr4kDegUIARDPAQ]]
 
- |Game Mechanics|:
+ 
+
+|Game Mechanics|:
 1.Movement control:
 -Accelerometer/Gyroscope Control
 -IR Sensors or Ultrasonic Sensors:
