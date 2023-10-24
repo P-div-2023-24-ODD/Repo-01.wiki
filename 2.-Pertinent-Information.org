@@ -9,7 +9,7 @@ Fourth concept : [[https://youtu.be/ph2Mux-9VUw?feature=shared]]
 
  
 |SL.No|Components or parts used | Links |
-|01|Ardiuno| https://www.arduino.cc/ |
+|01|Ardiuno| [[https://www.arduino.cc/?feature=share]] |
 |02|Breadboard|
 |03|Motors|
 |04|Buzzer|
