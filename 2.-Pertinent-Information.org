@@ -12,7 +12,7 @@ Fourth concept : [[https://youtu.be/ph2Mux-9VUw?feature=shared]]
 
 |SL.No|Components or parts used | Links |
 |01|Ardiuno| [[https://www.arduino.cc/?feature=share]] |
-|02|Breadboard| [[https://robocraze.com/blogs/post/what-is-bread-board#:~:text=Advantages%20of%20breadboard%3A,-Using%20a%20breadboard&text=To%20fix%20the%20components%2C%20no,easily%20insert%20the%20component%20leads.]] |
+|02|Breadboard| [[https://robocraze.com/blogs/post/what-is-bread-board#:~:text=Advantages%20of%20breadboard%3A,-Using%20a%20breadboard&text=To%20fix%20the%20components%2C%20no,easily%20insert%20the%20component%20leads.]]
 |03|Motors|
 |04|Buzzer|
 |05|Joystick,Phone,button|
