@@ -26,26 +26,26 @@
 
 * 5.3 Interaction details
 | subsystem 1 | subsystem 2 | subsystem 3 | subsystem 4 |
-| Spatial |  |  |  |
-| Data |  |  |  |
-| Material |  | |  |
+| Spatial |no  |no  |no  |
+| Data |no  |yes  |yes  |
+| Material |yes  |yes |yes  |
 
 
 | subsystem 2 | subsystem 1 | subsystem 3 | subsystem 4 |
-| Spatial | |  |  |
-| Data | |  | |
-| Material | |  | |
+| Spatial |no |no  |no  |
+| Data |no |no |no |
+| Material |yes |no  |no |
 
 
 | subsystem 3 | subsystem 1 | subsystem 2 | subsystem 4 |
-| Spatial |  |  |  |
-| Data |  |  |  |
-| Material | |  | |
+| Spatial |no  | no | no |
+| Data |yes  | no | yes |
+| Material |no | no | no|
 
 
 | subsystem 4 | subsystem 1 | subsystem 2 | subsystem 3 |
-| Spatial | | | |
-| Data | | | |
-| Material | | | |
+| Spatial |no | yes|no |
+| Data |no | no|yes |
+| Material |no |yes |no |
 
  
