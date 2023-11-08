@@ -18,6 +18,9 @@
 
 
 2)![WhatsApp Image 2023-11-07 at 23 20 13_36496e08](https://github.com/P-div-2023-24-ODD/Repo-01/assets/146371991/9bade6cb-eb8a-47d6-9391-50b2283635dc)
+ 
+* 3D components
+
 
 * Bill of materials
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
