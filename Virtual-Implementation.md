@@ -49,6 +49,22 @@
 ![WhatsApp Image 2023-11-19 at 10 45 37 PM](https://github.com/P-div-2023-24-ODD/Repo-01/assets/146354877/53b1c1a9-6e03-484d-8e56-9c28d59bd52d)
 
 
+![Screenshot 2023-11-09 233031](https://github.com/P-div-2023-24-ODD/Repo-01/assets/146354877/bc3e6e25-fa59-4fc9-a5c0-ab32b878b6b6)
+
+
+
+
+![Screenshot 2023-11-09 233047](https://github.com/P-div-2023-24-ODD/Repo-01/assets/146354877/6adea75b-73ca-4cf3-8e2b-78f27b19f690)
+
+
+
+![Screenshot 2023-11-09 233124](https://github.com/P-div-2023-24-ODD/Repo-01/assets/146354877/d3f0c22b-952a-4772-af1c-428dc24c2e0b)
+
+
+![Screenshot 2023-11-09 233143](https://github.com/P-div-2023-24-ODD/Repo-01/assets/146354877/12ae4d3e-419e-4319-9751-d5bdb545bda4)
+
+
+
 ## Flow-Chart ##
 
 
