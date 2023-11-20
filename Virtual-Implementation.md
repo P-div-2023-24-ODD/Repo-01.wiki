@@ -25,6 +25,30 @@
  
 ## 3D components ##
 
+
+
+![WhatsApp Image 2023-11-19 at 10 41 31 PM](https://github.com/P-div-2023-24-ODD/Repo-01/assets/146354877/1929c107-de1e-4fba-b7fb-d7de3c6d0bd3)
+
+
+
+![WhatsApp Image 2023-11-19 at 10 42 27 PM](https://github.com/P-div-2023-24-ODD/Repo-01/assets/146354877/c812e16b-764d-4834-ab7c-31fc3e8faae8)
+
+
+
+![WhatsApp Image 2023-11-19 at 10 43 26 PM](https://github.com/P-div-2023-24-ODD/Repo-01/assets/146354877/782a4a97-c79e-4688-a905-d1a7dedbe392)
+
+
+
+![WhatsApp Image 2023-11-19 at 10 44 06 PM](https://github.com/P-div-2023-24-ODD/Repo-01/assets/146354877/1a5592d1-407e-40db-a9ec-b28247d771d7)
+
+
+
+![WhatsApp Image 2023-11-19 at 10 44 46 PM](https://github.com/P-div-2023-24-ODD/Repo-01/assets/146354877/deb4a7ed-9077-4155-90f1-10d39082970d)
+
+
+![WhatsApp Image 2023-11-19 at 10 45 37 PM](https://github.com/P-div-2023-24-ODD/Repo-01/assets/146354877/53b1c1a9-6e03-484d-8e56-9c28d59bd52d)
+
+
 ## Flow-Chart ##
 
 
