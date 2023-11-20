@@ -26,42 +26,28 @@
 ## 3D components ##
 
 
-
-![WhatsApp Image 2023-11-19 at 10 41 31 PM](https://github.com/P-div-2023-24-ODD/Repo-01/assets/146354877/1929c107-de1e-4fba-b7fb-d7de3c6d0bd3)
-
-
-
-![WhatsApp Image 2023-11-19 at 10 42 27 PM](https://github.com/P-div-2023-24-ODD/Repo-01/assets/146354877/c812e16b-764d-4834-ab7c-31fc3e8faae8)
+![Screenshot 2023-11-20 235822](https://github.com/P-div-2023-24-ODD/Repo-01/assets/146354877/de5f243f-c82c-4bdb-9617-2f9c6a0c696c)
 
 
 
-![WhatsApp Image 2023-11-19 at 10 43 26 PM](https://github.com/P-div-2023-24-ODD/Repo-01/assets/146354877/782a4a97-c79e-4688-a905-d1a7dedbe392)
+![Screenshot 2023-11-20 235851](https://github.com/P-div-2023-24-ODD/Repo-01/assets/146354877/a30d5580-1bf6-4412-b2b1-b7dfaf69e337)
+
+
+![Screenshot 2023-11-20 235916](https://github.com/P-div-2023-24-ODD/Repo-01/assets/146354877/7fd5732c-8048-4c1c-9dfa-e55027a3d849)
+
+
+![Screenshot 2023-11-20 235947](https://github.com/P-div-2023-24-ODD/Repo-01/assets/146354877/981f8d96-5a08-4587-94d4-bfa44190c2eb)
 
 
 
-![WhatsApp Image 2023-11-19 at 10 44 06 PM](https://github.com/P-div-2023-24-ODD/Repo-01/assets/146354877/1a5592d1-407e-40db-a9ec-b28247d771d7)
+![Screenshot 2023-11-20 235450](https://github.com/P-div-2023-24-ODD/Repo-01/assets/146354877/0eedba4f-9be5-4886-905c-d3a0e32397fa)
 
 
-
-![WhatsApp Image 2023-11-19 at 10 44 46 PM](https://github.com/P-div-2023-24-ODD/Repo-01/assets/146354877/deb4a7ed-9077-4155-90f1-10d39082970d)
-
-
-![WhatsApp Image 2023-11-19 at 10 45 37 PM](https://github.com/P-div-2023-24-ODD/Repo-01/assets/146354877/53b1c1a9-6e03-484d-8e56-9c28d59bd52d)
-
-
-![Screenshot 2023-11-09 233031](https://github.com/P-div-2023-24-ODD/Repo-01/assets/146354877/bc3e6e25-fa59-4fc9-a5c0-ab32b878b6b6)
+![Screenshot 2023-11-20 235732](https://github.com/P-div-2023-24-ODD/Repo-01/assets/146354877/0e9c106c-5e4e-4b93-8047-3ea0abce2a2e)
 
 
 
 
-![Screenshot 2023-11-09 233047](https://github.com/P-div-2023-24-ODD/Repo-01/assets/146354877/6adea75b-73ca-4cf3-8e2b-78f27b19f690)
-
-
-
-![Screenshot 2023-11-09 233124](https://github.com/P-div-2023-24-ODD/Repo-01/assets/146354877/d3f0c22b-952a-4772-af1c-428dc24c2e0b)
-
-
-![Screenshot 2023-11-09 233143](https://github.com/P-div-2023-24-ODD/Repo-01/assets/146354877/12ae4d3e-419e-4319-9751-d5bdb545bda4)
 
 
 ##3D Modelling integration##
