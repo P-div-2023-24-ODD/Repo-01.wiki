@@ -855,7 +855,7 @@ table.MsoTableGrid
 
 SL NO | Part Name/Drawing | Name of the consumable | Specification | QTY
 -- | -- | -- | -- | --
-1 | Base | Foam sheet | 40*40 cm | 1
+1 | Base | Foam sheet | 40*50 cm | 1
 2 | Maze | Acrylic sheet | 32 cm | 1
 3 | Ball | Aluminium |   | 1
 4 | Supporter | Foam sheet | 22*20 cm | 1
