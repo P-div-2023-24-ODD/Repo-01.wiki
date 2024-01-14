@@ -21,7 +21,7 @@
 * 5.2 Subsystem identified
 1. Motion of ball
 2. Design of maize
-3. Navigation of gyro
+3. Button operation
 4. spinning of motors
 
 * 5.3 Interaction details
