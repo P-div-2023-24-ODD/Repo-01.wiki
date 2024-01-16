@@ -9,43 +9,38 @@
 | Portable | 2 |
 
 * 5.1.2 Pugh chart :
-|Design objectives | Weights | Design 1|Design 2|Design 3|Design 4|Design 5|
-|Safety | 9 | Datum | 0| 0|0|0|
-| Use of standard parts| 6 | Datum |0|++|+|0|
-| Batter backup | 8 | Datum |+|+|0|-|
-| Aesthetic | 5 | Datum |0|++|-|+|
-| Cost | 8 | Datum |-|+|+|++|
-| Portable | 2 | Datum |+|++|+|0|
-| Score(+)||0|11|43|16|21|
-| Score(-)||0|8|0|5|9|
-| Total ||0|3|43|11|12|
+| Design objectives |  Weights | Design 1| Design 2| Design 3| Design 4|
+| Use of standard parts| 6 | Datum |0|++|+|
+| Batter backup | 8 | Datum |+|+|0|
+| Aesthetic | 5 | Datum |0|++|-|
+| Cost | 8 | Datum |-|+|+|
+| Portable | 2 | Datum |+|++|+|
+| Score(+)||0|11|43|16|
+| Score(-)||0|8|0|5|
+| Total ||0|3|43|11|
 
 * 5.1.3
-|Design no.| Objective| Score Allocated| Justification for score allocated|
-|1|  Safety | Datum | |
-| |  Use of standard parts| Datum | |
+| Design no.| Objective| Score Allocated| Justification for score allocated|
+|1| Use of standard parts| Datum | |
 | |  Batter backup | Datum | |
 | |  Aesthetic | Datum | |
 | |  Cost | Datum | |
 | |  Portable | Datum | |
-|2|  Safety | 0 | |
-| |  Use of standard parts| 0 | |
-| |  Batter backup | + | |
-| |  Aesthetic | 0 | |
-| |  Cost | - | |
-| |  Portable | + | |
-|3|  Safety | 0 | |
-| |  Use of standard parts| ++ | |
-| |  Batter backup | + | |
-| |  Aesthetic | ++ | |
-| |  Cost | + | |
-| |  Portable | ++ | |
-|4|  Safety | 0 | |
-| |  Use of standard parts| + | |
-| |  Batter backup | 0 | |
-| |  Aesthetic | - | |
-| |  Cost | + | |
-| |  Portable | + | |
+|2|  Use of standard parts| 0 | Same as datum|
+| |  Batter backup | + | Can run for more time than datum for given supply|
+| |  Aesthetic | 0 | Same as datum|
+| |  Cost | - | It is more expensive than datum|
+| |  Portable | + | It is lighter compared o datum|
+|3| Use of standard parts| ++ | It uses more standard parts compared to datum|
+| |  Batter backup | + | Can run for more time than datum for given supply|
+| |  Aesthetic | ++ | Looks more attractive then other designs|
+| |  Cost | + | It is less expensive than datum|
+| |  Portable | ++ | It is more easy to move this design comparedto datum|
+|4|  Use of standard parts| + | It uses more standard parts compared to datum|
+| |  Batter backup | 0 | Same as datum|
+| |  Aesthetic | - | Looks less attractive then datum|
+| |  Cost | + | It is less expensive than datum|
+| |  Portable | + |  It is lighter compared o datum|
 
 * 5.2 Subsystem identified
 1. Motion of ball
